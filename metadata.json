@@ -1,0 +1,5 @@
+{
+  "name": "Speaking Mission 09: Overclock",
+  "description": "An intensive IELTS Speaking Part 1 practice application with real-time recording and automated submission.",
+  "requestFramePermissions": ["microphone"]
+}
